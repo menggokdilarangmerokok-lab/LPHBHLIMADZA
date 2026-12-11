@@ -8,7 +8,7 @@ if (!firebase.apps.length) {
 }
 const db = firebase.database();
 
-const TARGET = 15000000;
+const TARGET = 16450000;
 const EVENT_DATE = new Date('2027-04-04T10:00:00+07:00');
 
 function formatRupiah(n){
